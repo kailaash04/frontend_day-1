@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .flex-container{
+             display:flex; 
+            background-color:aliceblue;
+            border:2px solid black;
+            justify-content:center;
+            flex-direction: column;
+            border-radius:6px;
+            padding:10px;
+            gap:15px;
+            align-items: center;
+            width:350px;
+            height:450px;
+        }
+        .registration-container{
+              display:flex;
+            justify-content:center;
+            flex-direction: column;
+             min-height: 100vh;
+             align-items: center;
+             background-attachment: fixed;
+             background-color:gray;
+
+        }
+    </style>
+</head>
+<body>
+    <div class="registration-container">
+        <h1>login</h1>
+    <form class="flex-container">
+        <lable>name:</lable>
+        <input type="text">
+        <label>email</label>
+        <input type="email">
+        <input type="submit" value="submit" style="background-color: darkgoldenrod;">
+    </form>
+    </div>
+</body>
+</html>
